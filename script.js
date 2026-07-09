@@ -1,0 +1,1 @@
+function register(){document.getElementById('msg').innerText='Patient registered successfully (demo).';}
